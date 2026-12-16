@@ -2,10 +2,10 @@
 
 **Cricket API** is a REST cricket data API for developers building live-score apps, fantasy cricket platforms, betting tools, media match centres and prediction models. It covers Tests, ODIs, T20Is, ICC tournaments, the IPL, WPL, Big Bash, PSL, SA20, T20 Blast and domestic cricket worldwide, with live scores, innings scorecards, ball-by-ball deliveries, head-to-head records and pre-match and in-play odds from 18 bookmakers.
 
-- 🌐 Website: **[cricket-api.net](https://cricket-api.net/)**
-- 📘 Documentation: **[SportsAPI365 Cricket API docs](https://sportsapi365.com/docs/rapid/cricket)**
-- 🚀 Free plan on RapidAPI: **[Cricket API Data – Live Scores, Stats, Odds & Predictions](https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/cricket-api-data-live-scores-stats-odds-predictions)**
-- 🏟️ All sports from one provider: **[SportsAPI365](https://sportsapi365.com/)**
+- 🚀 **RapidAPI:** [Cricket API Data – Live Scores, Stats, Odds & Predictions](https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/cricket-api-data-live-scores-stats-odds-predictions) – free BASIC plan
+- 🌐 **Website:** [cricket-api.net](https://cricket-api.net/)
+- 🏟️ **SportsAPI365 Cricket API:** [sportsapi365.com/sports/cricket](https://sportsapi365.com/sports/cricket)
+- 📘 **Documentation:** [Cricket API docs](https://sportsapi365.com/docs/rapid/cricket)
 
 ---
 
@@ -24,6 +24,7 @@
 - [Use cases](#use-cases)
 - [FAQ](#faq)
 - [Related sports APIs](#related-sports-apis)
+- [Links](#links)
 
 ---
 
@@ -312,6 +313,17 @@ The same provider publishes APIs for 8 sports through [SportsAPI365](https://spo
 - ⚽ [Soccer API](https://github.com/soccer-api/soccer-api) – live scores, xG, shot maps and odds · [soccer-api.com](https://soccer-api.com/)
 - 🎾 [Tennis API](https://github.com/Tennis-API/tennis-api) – ATP, WTA, Challenger and ITF data since 1930 · [tennis-api.com](https://tennis-api.com)
 - 🏀 Basketball · 🏒 Ice hockey · ⚾ Baseball · 🏈 NFL · 🏓 Table tennis – [sportsapi365.com](https://sportsapi365.com/)
+
+---
+
+## Links
+
+| | |
+|---|---|
+| RapidAPI | https://rapidapi.com/jjrm365-kIFr3Nx_odV/api/cricket-api-data-live-scores-stats-odds-predictions |
+| Website | https://cricket-api.net/ |
+| SportsAPI365 Cricket API | https://sportsapi365.com/sports/cricket |
+| Documentation | https://sportsapi365.com/docs/rapid/cricket |
 
 ---
 
